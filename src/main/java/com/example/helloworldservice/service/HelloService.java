@@ -6,7 +6,7 @@ import org.springframework.stereotype.Service;
 @Service
 public class HelloService {
     public GreetingResponse sayHello(String name){
-        String message = "Hello " + name + "!";
+        String message = "Hello " + name + "! Welcome";
         return new GreetingResponse(message);
     }
 }
